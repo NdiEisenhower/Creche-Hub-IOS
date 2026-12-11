@@ -1,0 +1,6 @@
+git_url("https://github.com/NdiEisenhower/Creche-Hub-IOS-match.git")
+storage_mode("git")
+type("appstore")
+app_identifier(["com.cagisys.crechehub"])
+readonly(true)
+git_branch("main")

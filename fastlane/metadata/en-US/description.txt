@@ -1,0 +1,19 @@
+CrecheHub brings South African creches, teachers, and parents together in one fast, secure iOS app.
+
+FOR PARENTS
+• View daily check-ins, attendance history, and child report cards
+• Check monthly fee statements and keep track of payments
+• Report when your little one is off sick
+• Choose from 6 South African languages (English, isiZulu, Sesotho, Tshivenda, Xitsonga, and Afrikaans)
+
+FOR STAFF & CRECHE OWNERS
+• Sign children in and out quickly and keep your daily attendance register up to date
+• Send reports, manage classes, and communicate with parents
+• Start a free trial for your creche directly from the Apply tab
+
+BUILT FOR IPHONE & IPAD
+• Offline Morning Bag Checklist with daily auto-reset so nothing gets left behind
+• Offline Child & Creche Emergency Card with one-tap calling and allergy notes
+• Weekday Drop-Off and Pick-Up iOS Reminders
+• Optional Face ID / Touch ID App Lock to protect sensitive child and fee records under POPIA
+• Native navigation, quick sharing, document downloads, and adjustable portal text size

@@ -1,0 +1,28 @@
+name: iOS Build Check
+
+on:
+  pull_request:
+    branches: [ "main", "fast_lane" ]
+  workflow_dispatch:
+
+jobs:
+  build-simulator:
+    runs-on: macos-26
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Verify Xcode Version
+        run: xcodebuild -version
+
+      - name: Build for iOS Simulator (Unsigned)
+        run: |
+          xcodebuild \
+            -project CrecheHub.xcodeproj \
+            -scheme CrecheHub \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO \
+            build

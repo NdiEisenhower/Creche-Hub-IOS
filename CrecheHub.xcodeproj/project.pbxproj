@@ -1,0 +1,463 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1100000129C0000000000001 /* CrecheHubApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200000129C0000000000001 /* CrecheHubApp.swift */; };
+		1100000229C0000000000001 /* AppTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200000229C0000000000001 /* AppTab.swift */; };
+		1100000329C0000000000001 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200000329C0000000000001 /* AppSettings.swift */; };
+		1100000429C0000000000001 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200000429C0000000000001 /* NetworkMonitor.swift */; };
+		1100000529C0000000000001 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200000529C0000000000001 /* HapticManager.swift */; };
+		1100000629C0000000000001 /* BiometricAuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200000629C0000000000001 /* BiometricAuthManager.swift */; };
+		1100000729C0000000000001 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200000729C0000000000001 /* NotificationManager.swift */; };
+		1100000829C0000000000001 /* ChecklistStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200000829C0000000000001 /* ChecklistStore.swift */; };
+		1100000929C0000000000001 /* WebTabStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200000929C0000000000001 /* WebTabStore.swift */; };
+		1100001029C0000000000001 /* CrecheWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200001029C0000000000001 /* CrecheWebView.swift */; };
+		1100001129C0000000000001 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200001129C0000000000001 /* RootTabView.swift */; };
+		1100001229C0000000000001 /* ChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200001229C0000000000001 /* ChecklistView.swift */; };
+		1100001329C0000000000001 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200001329C0000000000001 /* SettingsView.swift */; };
+		1100001429C0000000000001 /* UtilityViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200001429C0000000000001 /* UtilityViews.swift */; };
+		1100001729C0000000000001 /* PortalDirectorySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200001929C0000000000001 /* PortalDirectorySheet.swift */; };
+		1100001829C0000000000001 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200002029C0000000000001 /* KeychainHelper.swift */; };
+		1100001929C0000000000001 /* NativeAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200002129C0000000000001 /* NativeAuthService.swift */; };
+		1100002029C0000000000001 /* QuickLookPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200002229C0000000000001 /* QuickLookPreview.swift */; };
+		1100002129C0000000000001 /* NativeLandingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200002329C0000000000001 /* NativeLandingView.swift */; };
+		1100002229C0000000000001 /* NativeLoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200002429C0000000000001 /* NativeLoginView.swift */; };
+		1100001529C0000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2200001529C0000000000001 /* Assets.xcassets */; };
+		1100001629C0000000000001 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2200001629C0000000000001 /* LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2200000029C0000000000001 /* CrecheHub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CrecheHub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2200000129C0000000000001 /* CrecheHubApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrecheHubApp.swift; sourceTree = "<group>"; };
+		2200000229C0000000000001 /* AppTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTab.swift; sourceTree = "<group>"; };
+		2200000329C0000000000001 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		2200000429C0000000000001 /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		2200000529C0000000000001 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		2200000629C0000000000001 /* BiometricAuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricAuthManager.swift; sourceTree = "<group>"; };
+		2200000729C0000000000001 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		2200000829C0000000000001 /* ChecklistStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistStore.swift; sourceTree = "<group>"; };
+		2200000929C0000000000001 /* WebTabStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebTabStore.swift; sourceTree = "<group>"; };
+		2200001029C0000000000001 /* CrecheWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrecheWebView.swift; sourceTree = "<group>"; };
+		2200001129C0000000000001 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		2200001229C0000000000001 /* ChecklistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistView.swift; sourceTree = "<group>"; };
+		2200001329C0000000000001 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2200001429C0000000000001 /* UtilityViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UtilityViews.swift; sourceTree = "<group>"; };
+		2200001529C0000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2200001629C0000000000001 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		2200001729C0000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		2200001829C0000000000001 /* CrecheHub.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CrecheHub.entitlements; sourceTree = "<group>"; };
+		2200001929C0000000000001 /* PortalDirectorySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PortalDirectorySheet.swift; sourceTree = "<group>"; };
+		2200002029C0000000000001 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		2200002129C0000000000001 /* NativeAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAuthService.swift; sourceTree = "<group>"; };
+		2200002229C0000000000001 /* QuickLookPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickLookPreview.swift; sourceTree = "<group>"; };
+		2200002329C0000000000001 /* NativeLandingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeLandingView.swift; sourceTree = "<group>"; };
+		2200002429C0000000000001 /* NativeLoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeLoginView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3300000129C0000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4400000029C0000000000001 = {
+			isa = PBXGroup;
+			children = (
+				4400000129C0000000000001 /* CrecheHub */,
+				4400000229C0000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4400000129C0000000000001 /* CrecheHub */ = {
+			isa = PBXGroup;
+			children = (
+				4400000329C0000000000001 /* App */,
+				4400000429C0000000000001 /* Models */,
+				4400000529C0000000000001 /* Services */,
+				4400000629C0000000000001 /* Web */,
+				4400000729C0000000000001 /* Views */,
+				4400000929C0000000000001 /* Resources */,
+				2200001529C0000000000001 /* Assets.xcassets */,
+			);
+			path = CrecheHub;
+			sourceTree = "<group>";
+		};
+		4400000229C0000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2200000029C0000000000001 /* CrecheHub.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4400000329C0000000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				2200000129C0000000000001 /* CrecheHubApp.swift */,
+				2200001729C0000000000001 /* Info.plist */,
+				2200001829C0000000000001 /* CrecheHub.entitlements */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		4400000429C0000000000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2200000229C0000000000001 /* AppTab.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4400000529C0000000000001 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2200000329C0000000000001 /* AppSettings.swift */,
+				2200000429C0000000000001 /* NetworkMonitor.swift */,
+				2200000529C0000000000001 /* HapticManager.swift */,
+				2200000629C0000000000001 /* BiometricAuthManager.swift */,
+				2200000729C0000000000001 /* NotificationManager.swift */,
+				2200000829C0000000000001 /* ChecklistStore.swift */,
+				2200002029C0000000000001 /* KeychainHelper.swift */,
+				2200002129C0000000000001 /* NativeAuthService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		4400000629C0000000000001 /* Web */ = {
+			isa = PBXGroup;
+			children = (
+				2200000929C0000000000001 /* WebTabStore.swift */,
+				2200001029C0000000000001 /* CrecheWebView.swift */,
+			);
+			path = Web;
+			sourceTree = "<group>";
+		};
+		4400000729C0000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2200001129C0000000000001 /* RootTabView.swift */,
+				2200001229C0000000000001 /* ChecklistView.swift */,
+				2200001329C0000000000001 /* SettingsView.swift */,
+				2200001929C0000000000001 /* PortalDirectorySheet.swift */,
+				2200002329C0000000000001 /* NativeLandingView.swift */,
+				2200002429C0000000000001 /* NativeLoginView.swift */,
+				4400000829C0000000000001 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4400000829C0000000000001 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				2200001429C0000000000001 /* UtilityViews.swift */,
+				2200002229C0000000000001 /* QuickLookPreview.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		4400000929C0000000000001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2200001629C0000000000001 /* LaunchScreen.storyboard */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6600000129C0000000000001 /* CrecheHub */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7700000229C0000000000001 /* Build configuration list for PBXNativeTarget "CrecheHub" */;
+			buildPhases = (
+				5500000129C0000000000001 /* Sources */,
+				3300000129C0000000000001 /* Frameworks */,
+				5500000229C0000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CrecheHub;
+			productName = CrecheHub;
+			productReference = 2200000029C0000000000001 /* CrecheHub.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8800000129C0000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					6600000129C0000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = 7700000129C0000000000001 /* Build configuration list for PBXProject "CrecheHub" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4400000029C0000000000001;
+			productRefGroup = 4400000229C0000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6600000129C0000000000001 /* CrecheHub */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5500000229C0000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1100001529C0000000000001 /* Assets.xcassets in Resources */,
+				1100001629C0000000000001 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5500000129C0000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1100000129C0000000000001 /* CrecheHubApp.swift in Sources */,
+				1100000229C0000000000001 /* AppTab.swift in Sources */,
+				1100000329C0000000000001 /* AppSettings.swift in Sources */,
+				1100000429C0000000000001 /* NetworkMonitor.swift in Sources */,
+				1100000529C0000000000001 /* HapticManager.swift in Sources */,
+				1100000629C0000000000001 /* BiometricAuthManager.swift in Sources */,
+				1100000729C0000000000001 /* NotificationManager.swift in Sources */,
+				1100000829C0000000000001 /* ChecklistStore.swift in Sources */,
+				1100000929C0000000000001 /* WebTabStore.swift in Sources */,
+				1100001029C0000000000001 /* CrecheWebView.swift in Sources */,
+				1100001129C0000000000001 /* RootTabView.swift in Sources */,
+				1100001229C0000000000001 /* ChecklistView.swift in Sources */,
+				1100001329C0000000000001 /* SettingsView.swift in Sources */,
+				1100001429C0000000000001 /* UtilityViews.swift in Sources */,
+				1100001729C0000000000001 /* PortalDirectorySheet.swift in Sources */,
+				1100001829C0000000000001 /* KeychainHelper.swift in Sources */,
+				1100001929C0000000000001 /* NativeAuthService.swift in Sources */,
+				1100002029C0000000000001 /* QuickLookPreview.swift in Sources */,
+				1100002129C0000000000001 /* NativeLandingView.swift in Sources */,
+				1100002229C0000000000001 /* NativeLoginView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		9900000129C0000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_BIT_CAST_VALUES = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9900000229C0000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_BIT_CAST_VALUES = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9900000329C0000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CrecheHub/App/CrecheHub.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4J687JQ55J;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CrecheHub/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cagisys.crechehub;
+				PRODUCT_NAME = CrecheHub;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9900000429C0000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CrecheHub/App/CrecheHub.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4J687JQ55J;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CrecheHub/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cagisys.crechehub;
+				PRODUCT_NAME = CrecheHub;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7700000129C0000000000001 /* Build configuration list for PBXProject "CrecheHub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9900000129C0000000000001 /* Debug */,
+				9900000229C0000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7700000229C0000000000001 /* Build configuration list for PBXNativeTarget "CrecheHub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9900000329C0000000000001 /* Debug */,
+				9900000429C0000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8800000129C0000000000001 /* Project object */;
+}
