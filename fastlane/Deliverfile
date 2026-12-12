@@ -1,0 +1,3 @@
+app_identifier("com.eisen.crechehub")
+primary_language("en-GB")
+languages(["en-GB"])

@@ -22,7 +22,7 @@ Native SwiftUI + `WKWebView` iOS application for [CrecheHub](https://daycare.cag
 | --- | --- |
 | Xcode Project | `CrecheHub.xcodeproj` |
 | Scheme | `CrecheHub` |
-| Bundle Identifier | `com.cagisys.crechehub` |
+| Bundle Identifier | `com.eisen.crechehub` |
 | Apple Team ID | `4J687JQ55J` |
 | Deployment Target | iOS 15.0 (iPhone & iPad) |
 | Match Repository | `https://github.com/NdiEisenhower/Creche-Hub-IOS-match.git` |
@@ -39,7 +39,7 @@ Create a **private** empty repository on GitHub at:
 2. Repository name: `Creche-Hub-IOS-match`
 3. Visibility: **Private**
 4. Initialize with a `main` branch (or check **Add a README file** so `main` exists).
-5. In App Store Connect, register the App ID `com.cagisys.crechehub` and create the `CrecheHub` app record.
+5. In App Store Connect, register the App ID `com.eisen.crechehub` and create the `CrecheHub` app record.
 6. In `NdiEisenhower/Creche-Hub-IOS` → **Settings → Secrets and variables → Actions**, add the same 5 repository secrets used in `Block-Fusion-IOS`:
    - `APP_STORE_CONNECT_KEY_ID`
    - `APP_STORE_CONNECT_ISSUER_ID`

@@ -1,19 +1,20 @@
-CrecheHub brings South African creches, teachers, and parents together in one fast, secure iOS app.
+Creche Hub — Everything your creche needs, in one place.
 
-FOR PARENTS
-• View daily check-ins, attendance history, and child report cards
-• Check monthly fee statements and keep track of payments
-• Report when your little one is off sick
-• Choose from 6 South African languages (English, isiZulu, Sesotho, Tshivenda, Xitsonga, and Afrikaans)
+Simple, powerful childcare management software for modern creches and daycare centres. Connect parents, teachers, and administrators in one fast, secure iOS app.
 
-FOR STAFF & CRECHE OWNERS
-• Sign children in and out quickly and keep your daily attendance register up to date
-• Send reports, manage classes, and communicate with parents
-• Start a free trial for your creche directly from the Apply tab
+KEY FEATURES
+• Child Profiles & Enrolment: Keep child records, allergies, medical notes, and authorised pickup people organised.
+• Daily Attendance & Check-In: Track arrivals, departures, and daily registers in seconds.
+• Fee Tracking & Invoices: View monthly fee statements, payment history, and download PDF invoices.
+• Daily & Term Report Cards: Share food, nap, mood, nappy, and milestone updates with parents.
+• Parent Notifications: Receive instant push alerts for announcements, arrivals, and messages.
+• Staff Management & HR: Manage staff shift clock-ins, rosters, leave, and responsibilities.
+• Reports & Admin Dashboard: Clear overview of enrolment, attendance, payments, and daily activities.
 
 BUILT FOR IPHONE & IPAD
-• Offline Morning Bag Checklist with daily auto-reset so nothing gets left behind
-• Offline Child & Creche Emergency Card with one-tap calling and allergy notes
-• Weekday Drop-Off and Pick-Up iOS Reminders
-• Optional Face ID / Touch ID App Lock to protect sensitive child and fee records under POPIA
-• Native navigation, quick sharing, document downloads, and adjustable portal text size
+• Offline Morning Bag Checklist (auto-resets daily) & Offline Child/Creche Emergency Card with one-tap calling
+• Weekday iOS Drop-Off & Pick-Up Reminders
+• Face ID / Touch ID App Lock & iOS Keychain Quick Sign-In for POPIA privacy
+• 6 South African Languages: English, isiZulu, Sesotho, Tshivenda, Xitsonga, and Afrikaans
+
+Manage your creche. Connect with parents. Grow your centre.

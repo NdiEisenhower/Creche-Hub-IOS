@@ -27,6 +27,12 @@
 		1100002029C0000000000001 /* QuickLookPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200002229C0000000000001 /* QuickLookPreview.swift */; };
 		1100002129C0000000000001 /* NativeLandingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200002329C0000000000001 /* NativeLandingView.swift */; };
 		1100002229C0000000000001 /* NativeLoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200002429C0000000000001 /* NativeLoginView.swift */; };
+		1100002329C0000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200002529C0000000000001 /* AppDelegate.swift */; };
+		1100002429C0000000000001 /* FirebaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2200002629C0000000000001 /* FirebaseManager.swift */; };
+		1100002529C0000000000001 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 2200002729C0000000000001 /* GoogleService-Info.plist */; };
+		1100002629C0000000000001 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 3300000229C0000000000001 /* FirebaseCore */; };
+		1100002729C0000000000001 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 3300000329C0000000000001 /* FirebaseAnalytics */; };
+		1100002829C0000000000001 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 3300000429C0000000000001 /* FirebaseMessaging */; };
 		1100001529C0000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2200001529C0000000000001 /* Assets.xcassets */; };
 		1100001629C0000000000001 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2200001629C0000000000001 /* LaunchScreen.storyboard */; };
 /* End PBXBuildFile section */
@@ -57,6 +63,9 @@
 		2200002229C0000000000001 /* QuickLookPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickLookPreview.swift; sourceTree = "<group>"; };
 		2200002329C0000000000001 /* NativeLandingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeLandingView.swift; sourceTree = "<group>"; };
 		2200002429C0000000000001 /* NativeLoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeLoginView.swift; sourceTree = "<group>"; };
+		2200002529C0000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		2200002629C0000000000001 /* FirebaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseManager.swift; sourceTree = "<group>"; };
+		2200002729C0000000000001 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -64,6 +73,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1100002629C0000000000001 /* FirebaseCore in Frameworks */,
+				1100002729C0000000000001 /* FirebaseAnalytics in Frameworks */,
+				1100002829C0000000000001 /* FirebaseMessaging in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -104,7 +116,9 @@
 			isa = PBXGroup;
 			children = (
 				2200000129C0000000000001 /* CrecheHubApp.swift */,
+				2200002529C0000000000001 /* AppDelegate.swift */,
 				2200001729C0000000000001 /* Info.plist */,
+				2200002729C0000000000001 /* GoogleService-Info.plist */,
 				2200001829C0000000000001 /* CrecheHub.entitlements */,
 			);
 			path = App;
@@ -129,6 +143,7 @@
 				2200000829C0000000000001 /* ChecklistStore.swift */,
 				2200002029C0000000000001 /* KeychainHelper.swift */,
 				2200002129C0000000000001 /* NativeAuthService.swift */,
+				2200002629C0000000000001 /* FirebaseManager.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -189,6 +204,11 @@
 			dependencies = (
 			);
 			name = CrecheHub;
+			packageProductDependencies = (
+				3300000229C0000000000001 /* FirebaseCore */,
+				3300000329C0000000000001 /* FirebaseAnalytics */,
+				3300000429C0000000000001 /* FirebaseMessaging */,
+			);
 			productName = CrecheHub;
 			productReference = 2200000029C0000000000001 /* CrecheHub.app */;
 			productType = "com.apple.product-type.application";
@@ -210,13 +230,16 @@
 			};
 			buildConfigurationList = 7700000129C0000000000001 /* Build configuration list for PBXProject "CrecheHub" */;
 			compatibilityVersion = "Xcode 14.0";
-			developmentRegion = en;
+			developmentRegion = "en-GB";
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
+				"en-GB",
 				Base,
 			);
 			mainGroup = 4400000029C0000000000001;
+			packageReferences = (
+				CC00000129C0000000000001 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			productRefGroup = 4400000229C0000000000001 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -233,6 +256,7 @@
 			files = (
 				1100001529C0000000000001 /* Assets.xcassets in Resources */,
 				1100001629C0000000000001 /* LaunchScreen.storyboard in Resources */,
+				1100002529C0000000000001 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -263,6 +287,8 @@
 				1100002029C0000000000001 /* QuickLookPreview.swift in Sources */,
 				1100002129C0000000000001 /* NativeLandingView.swift in Sources */,
 				1100002229C0000000000001 /* NativeLoginView.swift in Sources */,
+				1100002329C0000000000001 /* AppDelegate.swift in Sources */,
+				1100002429C0000000000001 /* FirebaseManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -404,7 +430,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.cagisys.crechehub;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eisen.crechehub;
 				PRODUCT_NAME = CrecheHub;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -428,7 +454,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.cagisys.crechehub;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eisen.crechehub;
 				PRODUCT_NAME = CrecheHub;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -458,6 +484,34 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+/* Begin XCRemoteSwiftPackageReference section */
+		CC00000129C0000000000001 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3300000229C0000000000001 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CC00000129C0000000000001 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		3300000329C0000000000001 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CC00000129C0000000000001 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		3300000429C0000000000001 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CC00000129C0000000000001 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 8800000129C0000000000001 /* Project object */;
 }

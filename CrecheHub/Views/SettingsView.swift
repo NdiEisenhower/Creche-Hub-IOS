@@ -6,6 +6,7 @@ struct SettingsView: View {
     @EnvironmentObject var authManager: BiometricAuthManager
     @EnvironmentObject var notificationManager: NotificationManager
     @EnvironmentObject var networkMonitor: NetworkMonitor
+    @EnvironmentObject var firebaseManager: FirebaseManager
 
     @Environment(\.presentationMode) private var presentationMode
 
@@ -121,9 +122,30 @@ struct SettingsView: View {
 
     private var remindersSection: some View {
         Section(
-            header: Text("Weekday Reminders"),
-            footer: Text("Local iOS reminders fire Monday to Friday so you never forget drop-off essentials or afternoon pick-up.")
+            header: Text("Push & Weekday Reminders"),
+            footer: Text("Enable Firebase Push Notifications for instant messages from your creche, plus local weekday reminders for drop-off and pick-up.")
         ) {
+            HStack {
+                Label("CrecheHub Push Notifications", systemImage: "bell.badge.fill")
+                Spacer()
+                if firebaseManager.pushAuthorizationStatus == .authorized || firebaseManager.pushAuthorizationStatus == .provisional {
+                    Text("Enabled")
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundColor(.green)
+                } else if firebaseManager.pushAuthorizationStatus == .denied {
+                    Text("Disabled")
+                        .font(.subheadline)
+                        .foregroundColor(.orange)
+                } else {
+                    Button("Enable") {
+                        HapticManager.lightImpact()
+                        firebaseManager.requestPushAuthorization()
+                    }
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundColor(CrecheTheme.lagoon)
+                }
+            }
+
             Toggle(isOn: $settings.dropOffReminderEnabled) {
                 Label("Morning Drop-Off Reminder", systemImage: "sunrise.fill")
             }
@@ -277,6 +299,12 @@ struct SettingsView: View {
                 Spacer()
                 Text("daycare.cagisys.com")
                     .foregroundColor(.secondary)
+            }
+            HStack {
+                Text("Firebase Push Token")
+                Spacer()
+                Text(firebaseManager.fcmToken != nil ? "Connected" : "Pending")
+                    .foregroundColor(firebaseManager.fcmToken != nil ? .green : .secondary)
             }
         }
     }

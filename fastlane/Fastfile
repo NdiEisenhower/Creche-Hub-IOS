@@ -1,7 +1,7 @@
 opt_out_usage
 default_platform(:ios)
 
-APP_IDENTIFIER = "com.cagisys.crechehub"
+APP_IDENTIFIER = "com.eisen.crechehub"
 
 platform :ios do
   desc "Build and push a new build to TestFlight with metadata sync"
@@ -54,6 +54,7 @@ platform :ios do
     begin
       deliver(
         api_key: api_key,
+        languages: ["en-GB"],
         skip_binary_upload: true,
         skip_screenshots: true,
         force: true,
@@ -76,6 +77,7 @@ platform :ios do
 
     deliver(
       api_key: api_key,
+      languages: ["en-GB"],
       skip_binary_upload: true,
       skip_screenshots: true,
       force: true,

@@ -21,7 +21,7 @@ struct SavedCredentials: Codable, Equatable {
 }
 
 enum KeychainHelper {
-    private static let service = "com.cagisys.crechehub.credentials"
+    private static let service = "com.eisen.crechehub.credentials"
 
     static func save(_ credentials: SavedCredentials, for role: LoginRole) {
         guard let data = try? JSONEncoder().encode(credentials) else { return }

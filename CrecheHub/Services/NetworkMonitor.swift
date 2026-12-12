@@ -7,7 +7,7 @@ final class NetworkMonitor: ObservableObject {
     @Published private(set) var connectionType: String = "Online"
 
     private let monitor = NWPathMonitor()
-    private let queue = DispatchQueue(label: "com.cagisys.crechehub.network")
+    private let queue = DispatchQueue(label: "com.eisen.crechehub.network")
 
     init() {
         monitor.pathUpdateHandler = { [weak self] path in

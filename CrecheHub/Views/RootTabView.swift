@@ -13,6 +13,7 @@ struct RootTabView: View {
     @EnvironmentObject var authManager: BiometricAuthManager
     @EnvironmentObject var webStore: WebTabStore
     @EnvironmentObject var checklistStore: ChecklistStore
+    @EnvironmentObject var firebaseManager: FirebaseManager
 
     @State private var surface: ActiveScreenSurface = .nativeLanding
     @State private var loginRoleSheet: LoginRole?
@@ -66,6 +67,26 @@ struct RootTabView: View {
                 previewFileItem = IdentifiableURL(url: fileURL)
                 webStore.downloadedFileURL = nil
             }
+        }
+        .onChange(of: firebaseManager.pendingDeepLinkURL) { deepURL in
+            if let deepURL = deepURL {
+                surface = .webPortal
+                webStore.load(url: deepURL)
+                firebaseManager.pendingDeepLinkURL = nil
+            }
+        }
+        .onChange(of: surface) { newSurface in
+            switch newSurface {
+            case .nativeLanding:
+                firebaseManager.logScreen("native_home")
+            case .nativeChecklist:
+                firebaseManager.logScreen("native_checklist")
+            case .webPortal:
+                firebaseManager.logScreen("web_portal")
+            }
+        }
+        .onChange(of: webStore.controller.portalMode) { newMode in
+            firebaseManager.syncRoleTopic(newMode)
         }
         .sheet(item: $loginRoleSheet) { role in
             NativeLoginView(

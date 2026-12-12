@@ -10,6 +10,7 @@ struct NativeLoginView: View {
 
     @EnvironmentObject var settings: AppSettings
     @EnvironmentObject var authManager: BiometricAuthManager
+    @EnvironmentObject var firebaseManager: FirebaseManager
     @Environment(\.presentationMode) private var presentationMode
 
     @State private var identifier: String = ""
@@ -267,6 +268,7 @@ struct NativeLoginView: View {
                     )
                 }
                 HapticManager.success()
+                firebaseManager.logLogin(role: role, method: saveToKeychain ? "native_keychain" : "native")
                 presentationMode.wrappedValue.dismiss()
                 onAuthenticated(destinationURL)
 
