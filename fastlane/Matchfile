@@ -1,4 +1,4 @@
-git_url("https://github.com/NdiEisenhower/Creche-Hub-IOS-match.git")
+git_url("https://github.com/NdiEisenhower/Block-Fusion-IOS-match.git")
 storage_mode("git")
 type("appstore")
 app_identifier(["com.eisen.crechehub"])
