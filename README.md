@@ -25,7 +25,7 @@ Native SwiftUI + `WKWebView` iOS application for [CrecheHub](https://daycare.cag
 | Bundle Identifier | `com.eisen.crechehub` |
 | Apple Team ID | `4J687JQ55J` |
 | Deployment Target | iOS 15.0 (iPhone & iPad) |
-| Match Repository | `https://github.com/NdiEisenhower/Block-Fusion-IOS-match.git` |
+| Match Repository | `https://github.com/NdiEisenhower/Creche-Hub-IOS-match.git` |
 
 > If you register a different Bundle ID in App Store Connect, update `PRODUCT_BUNDLE_IDENTIFIER` in `CrecheHub.xcodeproj/project.pbxproj`, `CrecheHub/App/Info.plist`, `fastlane/Appfile`, `fastlane/Matchfile`, and `APP_IDENTIFIER` in `fastlane/Fastfile`.
 
